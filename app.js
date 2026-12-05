@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const colors = ["springgreen", "cyan", "magenta", "red", "purple", "royalblue", "orange", "gold"];
     const symbols = ["✶", "✷"];
 
-    for (let i = 0; i < 150; i++) {
+    for (let i = 0; i < 80; i++) {
       const star = document.createElement("div");
       star.className = "star";
       star.style.position = "absolute";
