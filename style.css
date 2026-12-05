@@ -130,7 +130,7 @@ main {
 	margin: 8px auto 0 auto;
 	padding: 6px 18px;
 	border-radius: 10px;
-	background-color: darkblue;
+	background-color: royalblue;
 	color: cyan;
 	text-align: center;
 	font-weight: 700;
@@ -141,7 +141,7 @@ main {
 h2 {
 	text-align: center;
 	font-weight: 800;
-	color: cyan;
+	color: royalblue;
 	text-shadow: .1px .8px .8px black;
 }
 
