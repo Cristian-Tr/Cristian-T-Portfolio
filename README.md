@@ -4,9 +4,9 @@
 
 📈 Rezultate Audit Lighthouse
 
-🖥️ DESKTOP: Performance: 50 | Accesibility: 100 | Best practices: 100 | SEO: 100
+🖥️ DESKTOP: Performance: 89 | Accesibility: 100 | Best practices: 100 | SEO: 100
 
-📱 MOBILE:  Performance: 38 | Accesibility: 100 | Best practices: 100 | SEO: 100
+📱 MOBILE:  Performance: 56 | Accesibility: 100 | Best practices: 100 | SEO: 100
 
 🛠️ Tehnologii Utilizate
 HTML5 & CSS3 (Custom styling & Bootstrap 5) 🎨
