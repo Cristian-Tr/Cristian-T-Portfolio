@@ -100,12 +100,11 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   const phrases = [
+    'Digital Marketing',
     'Web Development',
-    'IT Support',
     'Frontend Projects',
     'Cookie Management',
     'Data Analytics',
-    'Digital Marketing'
   ];
 
   const el = document.querySelector('.scrambleText');
